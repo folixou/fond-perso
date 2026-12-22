@@ -1,0 +1,8 @@
+{
+  "name": "Fond perso",
+  "description": "Image de fond dans le chat, liens nettoyés, aperçus réparés et saisie cachée",
+  "authors": [{ "name": "Moi", "id": "0" }],
+  "main": "index.js",
+  "hash": "97cfe7a91f454eeebaeebde5726b0ce1e3f59185ca2f966d31909a3f9744bc7b",
+  "vendetta": { "icon": "ImageIcon" }
+}
