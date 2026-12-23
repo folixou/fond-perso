@@ -1,1 +1,1 @@
-# fond-perso
+# fond de conversation / serveur personnalisé pour discord revenge
